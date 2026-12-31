@@ -62,15 +62,6 @@ footer{width:min(1160px,calc(100% - 34px));margin:auto;padding:24px 0 38px;borde
  header{top:10px}.menu{display:block}.navlinks{display:none;position:absolute;top:58px;left:0;right:0;flex-direction:column;padding:10px;background:rgba(8,9,15,.97);border:1px solid var(--line);border-radius:15px}.navlinks.open{display:flex}
  section{padding-top:105px}.hero-art{height:330px;transform:none}.orb{width:190px;height:190px}.orb strong{font-size:60px}h1{font-size:52px}.lead{font-size:16px}.skills,.projects,.activities{grid-template-columns:1fr}.research{padding:24px}.contactbox{padding:55px 18px}footer{flex-direction:column;gap:10px}
 }
-.github-activity{margin-top:32px;padding:20px;border:1px solid var(--line);border-radius:20px;background:var(--panel)}
-.github-heading{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-bottom:16px}
-.github-heading h3{display:flex;align-items:center;gap:10px;font-size:18px}
-.github-heading h3::before{content:"";width:9px;height:9px;border-radius:50%;background:#39d353;box-shadow:0 0 0 4px #39d35320}
-.github-heading a{font-size:14px;color:var(--cyan)}
-.github-heading a:hover{text-decoration:underline}
-.github-chart{overflow-x:auto;background:white;border-radius:10px;padding:12px;color:#182130}
-.github-chart img{display:block;width:100%;min-width:600px}
-.github-activity + .projects{margin-top:20px}
 </style>
 </head>
 
@@ -162,19 +153,8 @@ footer{width:min(1160px,calc(100% - 34px));margin:auto;padding:24px 0 38px;borde
   <div class="reveal">
     <div class="num">04 / PROJECTS</div>
     <h2 class="title">Things I've <span class="gradient">built.</span></h2>
-    <p class="intro">A selection of engineering and AI-focused projects.</p>
+    <p class="intro">Explore the code behind my projects or try the interactive credit scorecard.</p>
   </div>
-
-  <aside class="github-activity reveal" aria-labelledby="github-title">
-    <div class="github-heading">
-      <h3 id="github-title">GitHub contributions</h3>
-      <a href="https://github.com/vinitpatil33" target="_blank" rel="noopener noreferrer">@vinitpatil33 ↗</a>
-    </div>
-    <div class="github-chart" tabindex="0" role="region" aria-label="Scrollable contribution calendar">
-      <img src="https://ghchart.rshah.org/vinitpatil33" loading="lazy" referrerpolicy="no-referrer"
-           alt="Vinit Patil’s GitHub contribution calendar. Darker green squares indicate more contributions.">
-    </div>
-  </aside>
 
   <div class="projects">
 
@@ -184,8 +164,7 @@ footer{width:min(1160px,calc(100% - 34px));margin:auto;padding:24px 0 38px;borde
       <p>Ask questions about local documents and check each answer against the cited passages. NexusAI combines keyword and vector search, runs read-only SQL queries on uploaded data, and compares machine learning models against a baseline.</p>
       <div class="techs"><span class="tech">Python</span><span class="tech">FastAPI</span><span class="tech">LangGraph</span><span class="tech">Qdrant</span><span class="tech">React</span></div>
       <div style="display:flex;flex-wrap:wrap;gap:10px">
-        <a class="btn" href="https://github.com/vinitpatil33/NexusAI" target="_blank" rel="noopener noreferrer">GitHub repository</a>
-        <a class="btn" href="https://github.com/vinitpatil33/NexusAI/blob/main/docs/demo/NexusAI_V4_Demo.mp4" target="_blank" rel="noopener noreferrer">81-second demo</a>
+        <a class="btn" href="#contact">Ask about NexusAI</a>
       </div>
     </article>
 
@@ -203,15 +182,14 @@ footer{width:min(1160px,calc(100% - 34px));margin:auto;padding:24px 0 38px;borde
       <h3>Customer Service System</h3>
       <p>A software project focused on organizing customer-service workflows and creating a structured user-facing system.</p>
       <div class="techs"><span class="tech">Web</span><span class="tech">JavaScript</span><span class="tech">Software</span></div>
-      <a class="btn" href="https://github.com/vinitpatil33" target="_blank">GitHub ↗</a>
     </article>
 
     <article class="project reveal">
       <div class="big">02</div><span class="tag">AI / HEALTHCARE</span>
-      <h3>Medical Insurance Detector</h3>
-      <p>An AI/data-oriented project exploring automated analysis and detection within medical insurance-related information.</p>
+      <h3>Medical Insurance Charge Estimator</h3>
+      <p>This Flask demo uses linear regression to estimate medical charges from six inputs, including age, BMI and smoking status.</p>
       <div class="techs"><span class="tech">Python</span><span class="tech">AI</span><span class="tech">Data</span></div>
-      <a class="btn" href="https://github.com/vinitpatil33" target="_blank">GitHub ↗</a>
+      <a class="btn" href="https://github.com/vinitpatil33/medical-insurance-detector" target="_blank" rel="noopener noreferrer" aria-label="View Medical Insurance Charge Estimator on GitHub">GitHub repository ↗</a>
     </article>
 
     <article class="project reveal">
@@ -219,7 +197,6 @@ footer{width:min(1160px,calc(100% - 34px));margin:auto;padding:24px 0 38px;borde
       <h3>MMA Fight Analysis</h3>
       <p>A computer-vision and analysis concept focused on extracting useful information from MMA fight footage and events.</p>
       <div class="techs"><span class="tech">Python</span><span class="tech">Computer Vision</span><span class="tech">Analysis</span></div>
-      <a class="btn" href="https://github.com/vinitpatil33" target="_blank">GitHub ↗</a>
     </article>
 
     <article class="project reveal">
@@ -227,23 +204,22 @@ footer{width:min(1160px,calc(100% - 34px));margin:auto;padding:24px 0 38px;borde
       <h3>Stock Market Agent</h3>
       <p>An AI-oriented project exploring an agent workflow for stock-market information and analysis.</p>
       <div class="techs"><span class="tech">Python</span><span class="tech">AI</span><span class="tech">Finance</span></div>
-      <a class="btn" href="https://github.com/vinitpatil33" target="_blank">GitHub ↗</a>
     </article>
 
     <article class="project reveal">
       <div class="big">05</div><span class="tag">OCR / AI</span>
-      <h3>OCR System</h3>
-      <p>A project focused on optical character recognition and extracting readable text from visual information.</p>
+      <h3>Optical Character Recognition</h3>
+      <p>Extract printed text from an image with Tesseract. The image stays on your computer.</p>
       <div class="techs"><span class="tech">Python</span><span class="tech">OCR</span><span class="tech">Computer Vision</span></div>
-      <a class="btn" href="https://github.com/vinitpatil33" target="_blank">GitHub ↗</a>
+      <a class="btn" href="https://github.com/vinitpatil33/OCR--Optical-Character-Recognition-" target="_blank" rel="noopener noreferrer" aria-label="View Optical Character Recognition on GitHub">GitHub repository ↗</a>
     </article>
 
     <article class="project reveal">
       <div class="big">06</div><span class="tag">IN PROGRESS</span>
-      <h3>AI Fitness Monitoring</h3>
-      <p>An AI fitness-monitoring project currently in development, exploring automatic exercise recognition and activity monitoring.</p>
+      <h3>VisionFit-AI</h3>
+      <p>VisionFit-AI uses YOLO-Pose to recognize exercises, count repetitions and assess form.</p>
       <div class="techs"><span class="tech">Python</span><span class="tech">AI</span><span class="tech">Computer Vision</span></div>
-      <a class="btn" href="https://github.com/vinitpatil33" target="_blank">GitHub ↗</a>
+      <a class="btn" href="https://github.com/vinitpatil33/VisionFit-AI" target="_blank" rel="noopener noreferrer" aria-label="View VisionFit-AI on GitHub">GitHub repository ↗</a>
     </article>
 
   </div>
